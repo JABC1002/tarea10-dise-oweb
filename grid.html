@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            height: 500px;
+            width: 1000px;
+        }
+        h1{
+            margin-left: 30px;
+        }
+        #container{
+            width: 100%;
+            height: 100%;
+            margin: 30px;
+            gap:10px;
+            padding: 10px;
+            border: 1px solid;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-areas: "one two two three"
+                                 "one five seven four"
+                                 "one eight six four";
+        }
+        .caja{
+            color: white;
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+}
+        
+        #uno{
+            background-color: green;
+            grid-area: one;
+        }
+        
+        #dos{
+            background-color: green;
+            grid-area: two;
+        }
+        #tres{
+            background-color: red;
+            grid-area: three;
+        }
+        #cuatro{
+            background-color: green;
+            grid-area: four;
+        }
+        #cinco{
+            background-color: yellow;
+            grid-area: five;
+        }
+        #seis{
+            background-color: yellow;
+            grid-area: six;
+        }
+        #siete{
+            background-color: red;
+            grid-area: seven;
+        }
+        #ocho{
+            background-color: red;
+            grid-area: eight;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>
+        GRID 1
+    </h1>
+    <div id="container">
+        <div id="uno" class="caja"><p>UNO</p></div>
+        <div id="dos" class="caja">DOS</div>
+        <div id="tres" class="caja">TRES</div>
+        <div id="cuatro" class="caja">CUATRO</div>
+        <div id="cinco" class="caja">CINCO</div>
+        <div id="seis" class="caja">SEIS</div>
+        <div id="siete" class="caja">SIETE</div>
+        <div id="ocho" class="caja">OCHO</div>
+    </div>
+</body>
+</html>
